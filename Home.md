@@ -11,6 +11,8 @@ ConversationalAI's typical [architecture](https://towardsdatascience.com/archite
 6. Message Generator
 7. Text-To-Speech(TTS) 
 
+![](https://miro.medium.com/max/3004/1*0JqMq7W9ndcOmL3UQ5lPhQ.png)
+
 First we understand How the speech to text part is done. [Here](https://www.analyticsvidhya.com/blog/2019/07/learn-build-first-speech-to-text-model-python/) you can understand everything about sound-signal-processing, and you can even attempt to build your own speech to text model trained on Google's Speech command [Dataset](https://www.kaggle.com/c/tensorflow-speech-recognition-challenge).
 
 So, I think after reading this you had a clear understanding of Speech to text, [Here](https://www.ubuntupit.com/best-open-source-speech-recognition-tools-for-linux/) you can explore the top open source software that is present for development and deployment.
@@ -24,7 +26,13 @@ Now we focus on learning about NLU and what it does do? Here is a link to unders
 
 Next we come to Dialogue management system([DM](https://en.wikipedia.org/wiki/Dialog_manager)), It basically acts as a Bridge between action and input by fetching relevant data from database/web page and create a action response for the the Intents/Entities extracted by  NLU unit. So depending on the Intent of the user the DM can prescribe action like Transcribing, Information Retrieval, Asking Required details from the user.
 
-If you have already been researching about ConversationalAI you must have definitely come across Google's [Meena](https://ai.googleblog.com/2020/01/towards-conversational-agent-that-can.html) and Facebook's [Blender Bot](https://ai.facebook.com/blog/state-of-the-art-open-source-chatbot/), If you haven't now you have :)
+
+
+![](https://blog.vsoftconsulting.com/hs-fs/hubfs/Dailogue%20Manager-1.jpg?width=1716&name=Dailogue%20Manager-1.jpg)
+
+
+
+If you have already been researching about ConversationalAI you must have definitely come across Google's [Meena](https://ai.googleblog.com/2020/01/towards-conversational-agent-that-can.html) and Facebook's [Blender Bot](https://ai.facebook.com/blog/state-of-the-art-open-source-chatbot/), If you haven't, now you know :)
 
 I have come across a wonderfully written 3 part series on Blender Bot([part-I](https://towardsdatascience.com/blender-bot-part-1-the-data-524beaedde65), [part-II](https://towardsdatascience.com/blender-bot-part-2-the-transformer-2e4d960b149f), [part-III](https://towardsdatascience.com/blender-bot-part-3-the-many-architectures-a6ebff0d75a6)). Especially [part-II](https://towardsdatascience.com/blender-bot-part-2-the-transformer-2e4d960b149f) and [part-III](https://towardsdatascience.com/blender-bot-part-3-the-many-architectures-a6ebff0d75a6) gives you good understanding of training a Message generator and how to give more human like features to the bot like Empathy, Domain Knowledge, Engaging-ness, Personality to our Bot. 
 
