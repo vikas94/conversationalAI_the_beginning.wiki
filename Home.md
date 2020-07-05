@@ -11,7 +11,7 @@ ConversationalAI's typical [architecture](https://towardsdatascience.com/archite
 6. Message Generator
 7. Text-To-Speech(TTS) 
 
-1. First we understand How the speech to text part is done. [Here](https://www.analyticsvidhya.com/blog/2019/07/learn-build-first-speech-to-text-model-python/) you can understand everything about sound-signal-processing, and you can even attempt to build your own speech to text model trained on Google's Speech command [Dataset](https://www.kaggle.com/c/tensorflow-speech-recognition-challenge).
+First we understand How the speech to text part is done. [Here](https://www.analyticsvidhya.com/blog/2019/07/learn-build-first-speech-to-text-model-python/) you can understand everything about sound-signal-processing, and you can even attempt to build your own speech to text model trained on Google's Speech command [Dataset](https://www.kaggle.com/c/tensorflow-speech-recognition-challenge).
 
 So, I think after reading this you had a clear understanding of Speech to text, [Here](https://www.ubuntupit.com/best-open-source-speech-recognition-tools-for-linux/) you can explore the top open source software that is present for development and deployment.
 
@@ -20,7 +20,7 @@ Production-quality STT(Speech-to-text) is currently the domain of a handful of c
 
 If you are working on transcribing services go through these: [AWS](https://docs.aws.amazon.com/transcribe/latest/dg/getting-started-python.html), [Amazon Transcribe](https://aws.amazon.com/transcribe/), Sample Aws [Code](https://dev.to/botreetechnologies/voice-to-text-using-aws-transcribe-with-python-1cfc), for thorough read go through this in [STT and TTS](https://medium.com/@likhita507/conversion-of-text-to-speech-speech-to-text-using-cloud-services-5189f508bc9).
 
-2. Now we focus on learning about NLU and what it does do? Here is a link to understand and compare various [NLU services](https://medium.com/@fahrettinf/natural-language-understanding-f50cc3229991) and how does [Dialogflow](https://medium.com/@samuel_22971/google-dialogflow-vs-microsoft-luis-vs-ibm-watson-assistant-conversational-ai-comparision-eb2d374f1413) come into the picture. Still so much confusion on what is NLP what is NLU and what suites you? try [this](https://chatbotsmagazine.com/these-five-platforms-will-make-your-bots-language-intelligent-634556750abd) and [this](https://monkeylearn.com/blog/natural-language-understanding/) for better understanding.
+Now we focus on learning about NLU and what it does do? Here is a link to understand and compare various [NLU services](https://medium.com/@fahrettinf/natural-language-understanding-f50cc3229991) and how does [Dialogflow](https://medium.com/@samuel_22971/google-dialogflow-vs-microsoft-luis-vs-ibm-watson-assistant-conversational-ai-comparision-eb2d374f1413) come into the picture. Still so much confusion on what is NLP what is NLU and what suites you? try [this](https://chatbotsmagazine.com/these-five-platforms-will-make-your-bots-language-intelligent-634556750abd) and [this](https://monkeylearn.com/blog/natural-language-understanding/) for better understanding.
 
 
 Next let me introduce you to the best possible datasets online for training your model. Here you can choose the [datasets](https://lionbridge.ai/datasets/the-best-25-datasets-for-natural-language-processing/) you want to train your Model.
